@@ -4,7 +4,6 @@
 
 int main() {
     int heads = 0, tails = 0;
-    
     srand(time(NULL));
     
     printf("Tossing a coin...\n");
@@ -20,6 +19,12 @@ int main() {
     }
     
     printf("Heads: %d, Tails: %d\n", heads, tails);
+    
+    if (heads > tails) {
+        printf("You won!\n");
+    } else {
+        printf("You lost!\n");
+    }
     
     return 0;
 }
